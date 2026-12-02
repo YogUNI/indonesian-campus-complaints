@@ -1,499 +1,499 @@
 id,bentuk_informal,bentuk_baku,kata_dasar,pola_imbuhan,ambigu,catatan,status
-A0001,ngerjain,mengerjakan,kerja,nge-,ya,juga 'mengerjai' (mengakali/mengerjai orang): 'dosen ngerjain mahasiswa',draft_perlu_verifikasi
-A0002,dikerjain,dikerjakan,kerja,di-...-in,ya,juga 'dikerjai' (dikibuli),draft_perlu_verifikasi
-A0003,ngurus,mengurus,urus,n-,tidak,nan,draft_perlu_verifikasi
-A0004,ngurusin,mengurus,urus,nge-...-in,tidak,'ngurusin' juga 'mengurusi',draft_perlu_verifikasi
-A0005,diurusin,diurus,urus,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0006,nyari,mencari,cari,ny-,tidak,nan,draft_perlu_verifikasi
-A0007,nanya,bertanya,tanya,n-,tidak,nan,draft_perlu_verifikasi
-A0008,nanyain,menanyakan,tanya,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0009,ditanyain,ditanyakan,tanya,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0010,nulis,menulis,tulis,n-,tidak,nan,draft_perlu_verifikasi
-A0011,ngirim,mengirim,kirim,ng-,tidak,nan,draft_perlu_verifikasi
-A0012,ngirimin,mengirimkan,kirim,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0013,dikirimin,dikirimkan,kirim,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0014,nunggu,menunggu,tunggu,n-,tidak,nan,draft_perlu_verifikasi
-A0015,nungguin,menunggu,tunggu,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0016,ditungguin,ditunggu,tunggu,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0017,ngeluh,mengeluh,keluh,nge-,tidak,nan,draft_perlu_verifikasi
-A0018,ngeluhin,mengeluhkan,keluh,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0019,ngomong,berbicara,omong,ng-,tidak,nan,draft_perlu_verifikasi
-A0020,ngasih,memberi,kasih,ng-,tidak,nan,draft_perlu_verifikasi
-A0021,dikasih,diberi,kasih,di-,tidak,nan,draft_perlu_verifikasi
-A0022,dikasih tau,diberi tahu,kasih tahu,di-,tidak,nan,draft_perlu_verifikasi
-A0023,ngabarin,mengabari,kabar,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0024,ngecek,mengecek,cek,nge-,tidak,nan,draft_perlu_verifikasi
-A0025,dicek,diperiksa,cek,di-,tidak,'dicek' sudah lazim; opsional diubah,draft_perlu_verifikasi
-A0026,ngecekin,memeriksa,cek,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0027,ngebantu,membantu,bantu,nge-,tidak,nan,draft_perlu_verifikasi
-A0028,bantuin,membantu,bantu,-in,tidak,nan,draft_perlu_verifikasi
-A0029,dibantuin,dibantu,bantu,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0030,ngejelasin,menjelaskan,jelas,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0031,jelasin,menjelaskan,jelas,-in,tidak,nan,draft_perlu_verifikasi
-A0032,dijelasin,dijelaskan,jelas,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0033,nyelesein,menyelesaikan,selesai,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0034,diselesein,diselesaikan,selesai,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0035,beresin,membereskan,beres,-in,tidak,nan,draft_perlu_verifikasi
-A0036,benerin,memperbaiki,benar,-in,tidak,nan,draft_perlu_verifikasi
-A0037,ngebenerin,memperbaiki,benar,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0038,betulin,memperbaiki,betul,-in,tidak,nan,draft_perlu_verifikasi
-A0039,dibenerin,diperbaiki,benar,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0040,nyampein,menyampaikan,sampai,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0041,disampein,disampaikan,sampai,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0042,nyuruh,menyuruh,suruh,ny-,tidak,nan,draft_perlu_verifikasi
-A0043,dibatalin,dibatalkan,batal,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0044,ngebatalin,membatalkan,batal,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0045,dihapusin,dihapus,hapus,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0046,dibalesin,dibalas,balas,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0047,dibales,dibalas,balas,di-,tidak,nan,draft_perlu_verifikasi
-A0048,ngebales,membalas,balas,nge-,tidak,nan,draft_perlu_verifikasi
-A0049,dijawabin,dijawab,jawab,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0050,ngejawab,menjawab,jawab,nge-,tidak,nan,draft_perlu_verifikasi
-A0051,dibayarin,dibayarkan,bayar,di-...-in,ya,juga 'dibayari' (ditraktir),draft_perlu_verifikasi
-A0052,bayarin,membayarkan,bayar,-in,ya,juga 'membayari',draft_perlu_verifikasi
-A0053,ngelunasin,melunasi,lunas,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0054,dilunasin,dilunasi,lunas,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0055,ngajuin,mengajukan,ajukan,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0056,diajuin,diajukan,ajukan,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0057,ngumpulin,mengumpulkan,kumpul,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0058,dikumpulin,dikumpulkan,kumpul,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0059,ngelapor,melapor,lapor,nge-,tidak,nan,draft_perlu_verifikasi
-A0060,ngelaporin,melaporkan,lapor,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0061,dilaporin,dilaporkan,lapor,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0062,ngadu,mengadu,adu,ng-,tidak,nan,draft_perlu_verifikasi
-A0063,ngaduin,mengadukan,adu,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0064,diaduin,diadukan,adu,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0065,ngeluarin,mengeluarkan,keluar,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0066,dikeluarin,dikeluarkan,keluar,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0067,keliatan,terlihat,lihat,ke-,tidak,nan,draft_perlu_verifikasi
-A0068,kedengeran,terdengar,dengar,ke-,tidak,nan,draft_perlu_verifikasi
-A0069,ketinggalan,tertinggal,tinggal,ke-...-an,ya,juga 'ketinggalan (info/jadwal/kelas)',draft_perlu_verifikasi
-A0070,kelewat,terlewat,lewat,ke-,tidak,nan,draft_perlu_verifikasi
-A0071,kelupaan,terlupa,lupa,ke-...-an,tidak,nan,draft_perlu_verifikasi
-A0072,kepake,terpakai,pakai,ke-,tidak,nan,draft_perlu_verifikasi
-A0073,ketemu,bertemu,temu,ke-,tidak,nan,draft_perlu_verifikasi
-A0074,ketauan,ketahuan,tahu,ke-,tidak,nan,draft_perlu_verifikasi
-A0075,kejebak,terjebak,jebak,ke-,tidak,nan,draft_perlu_verifikasi
-A0076,keblokir,terblokir,blokir,ke-,tidak,nan,draft_perlu_verifikasi
-A0077,kehapus,terhapus,hapus,ke-,tidak,nan,draft_perlu_verifikasi
-A0078,keinput,terinput,input,ke-,tidak,nan,draft_perlu_verifikasi
-A0079,ketolak,tertolak,tolak,ke-,tidak,nan,draft_perlu_verifikasi
-A0080,ketunda,tertunda,tunda,ke-,tidak,nan,draft_perlu_verifikasi
-A0081,ngobrol,bercakap-cakap,obrol,ng-,tidak,nan,draft_perlu_verifikasi
-A0082,ngebahas,membahas,bahas,nge-,tidak,nan,draft_perlu_verifikasi
-A0083,ngejar,mengejar,jar,nge-,tidak,nan,draft_perlu_verifikasi
-A0084,ngerasa,merasa,rasa,nge-,tidak,nan,draft_perlu_verifikasi
-A0085,ngerasain,merasakan,rasa,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0086,dirasain,dirasakan,rasa,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0087,ngalamin,mengalami,alam,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0088,dialamin,dialami,alam,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0089,ngubah,mengubah,ubah,ng-,tidak,nan,draft_perlu_verifikasi
-A0090,ngerubah,mengubah,ubah,nge-,tidak,'merubah' tidak baku,draft_perlu_verifikasi
-A0091,ngeganti,mengganti,ganti,nge-,tidak,nan,draft_perlu_verifikasi
-A0092,ngegantiin,menggantikan,ganti,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0093,digantiin,digantikan,ganti,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0094,ngejanjiin,menjanjikan,janji,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0095,dijanjiin,dijanjikan,janji,di-...-in,tidak,sering konteks keluhan: dijanjikan tapi tidak terealisasi,draft_perlu_verifikasi
-A0096,ngecewain,mengecewakan,kecewa,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0097,dikecewain,dikecewakan,kecewa,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0098,ngerugiin,merugikan,rugi,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0099,dirugiin,dirugikan,rugi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0100,ngerepotin,merepotkan,repot,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0101,ngurangin,mengurangi,kurang,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0102,dikurangin,dikurangi,kurang,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0103,nambahin,menambahkan,tambah,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0104,ditambahin,ditambahkan,tambah,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0105,ngertiin,memahami,erti,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0106,bikin,membuat,bikin,(tanpa afiks),ya,'bikin' = membuat atau menyebabkan ('bikin stres'),draft_perlu_verifikasi
-A0107,bikinin,membuatkan,bikin,-in,tidak,nan,draft_perlu_verifikasi
-A0108,dibikin,dibuat,bikin,di-,tidak,nan,draft_perlu_verifikasi
-A0109,dibikinin,dibuatkan,bikin,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0110,dianter,diantar,antar,di-,tidak,nan,draft_perlu_verifikasi
-A0111,nganter,mengantar,antar,ng-,tidak,nan,draft_perlu_verifikasi
-A0112,dianterin,diantarkan,antar,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0113,ngantri,mengantre,antre,ng-,tidak,nan,draft_perlu_verifikasi
-A0114,ditagihin,ditagih,tagih,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0115,dikonfirmasiin,dikonfirmasi,konfirmasi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0116,diproses in,diproses,proses,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0117,ditelp,ditelepon,telepon,di-,tidak,nan,draft_perlu_verifikasi
-A0118,ditelpon,ditelepon,telepon,di-,tidak,nan,draft_perlu_verifikasi
-A0119,dicall,ditelepon,call,di-,tidak,campur kode,draft_perlu_verifikasi
-A0120,dichat,dikirimi pesan,chat,di-,tidak,campur kode,draft_perlu_verifikasi
-A0121,ngechat,mengirim pesan,chat,nge-,tidak,campur kode,draft_perlu_verifikasi
-A0122,ngecall,menelepon,call,nge-,tidak,campur kode,draft_perlu_verifikasi
-A0123,nge-chat,mengirim pesan,chat,nge-,tidak,campur kode,draft_perlu_verifikasi
-A0124,diclose,ditutup,close,di-,tidak,campur kode; tiket diclose = ditutup,draft_perlu_verifikasi
-A0125,diupdate,diperbarui,update,di-,tidak,campur kode,draft_perlu_verifikasi
-A0126,dicancel,dibatalkan,cancel,di-,tidak,campur kode,draft_perlu_verifikasi
-A0127,diinfo,diinformasikan,info,di-,tidak,campur kode,draft_perlu_verifikasi
-A0128,diinfoin,diinformasikan,info,di-...-in,tidak,campur kode,draft_perlu_verifikasi
-A0129,disuruh,disuruh,suruh,di-,tidak,sudah baku; hanya untuk kelengkapan pola,draft_perlu_verifikasi
-A0130,dimundurin,dimundurkan,mundur,di-...-in,tidak,jadwal diundur/dimundurkan,draft_perlu_verifikasi
-A0131,diundur,diundurkan,undur,di-,tidak,jadwal ujian/sidang diundur; tidak perlu diubah,draft_perlu_verifikasi
-A0132,dipercepat,dipercepat,cepat,di-,tidak,sudah baku,draft_perlu_verifikasi
-A0133,dioper,dilempar antarunit,oper,di-,ya,bisa juga 'dioper' bola; di kampus = dilempar antarunit,draft_perlu_verifikasi
-A0134,ngelock,mengunci,lock,nge-,tidak,padanan 'lock' = kunci,draft_perlu_verifikasi
-A0135,ngelockin,mengunci,lock,nge-...-in,tidak,padanan 'lock' = kunci,draft_perlu_verifikasi
-A0136,dilock,dikunci,lock,di-,tidak,nan,draft_perlu_verifikasi
-A0137,dilockin,dikunci,lock,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0138,kelock,terkunci,lock,ke-,ya,'kelock' = terkunci atau terblokir; akun/KRS 'kelock' perlu dibedakan dari 'keblokir',draft_perlu_verifikasi
-A0139,lockan,penguncian,lock,-an,tidak,nan,draft_perlu_verifikasi
-A0140,ngedrop,menggugurkan (mata kuliah),drop,nge-,ya,'ngedrop' = menarik/membatalkan MK; bukan 'drop out',draft_perlu_verifikasi
-A0141,ngedropin,menggugurkan,drop,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0142,didrop,digugurkan,drop,di-,ya,"'didrop' = MK dibatalkan, atau mahasiswa dikeluarkan (DO)",draft_perlu_verifikasi
-A0143,didropin,digugurkan,drop,di-...-in,ya,'didropin' = dibatalkan/dikeluarkan,draft_perlu_verifikasi
-A0144,kedrop,tergugur,drop,ke-,ya,'kedrop' = gugur dari MK atau ter-drop sistem tanpa sengaja,draft_perlu_verifikasi
-A0145,dropan,pengguguran,drop,-an,tidak,nan,draft_perlu_verifikasi
-A0146,ngulang,mengulang,ulang,ng-,tidak,nan,draft_perlu_verifikasi
-A0147,ngulangin,mengulangi,ulang,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0148,diulangin,diulang,ulang,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0149,keulang,terulang,ulang,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0150,nyicil,mencicil,cicil,ny-,tidak,nan,draft_perlu_verifikasi
-A0151,nyicilin,mencicil,cicil,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0152,dicicilin,dicicil,cicil,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0153,nagih,menagih,tagih,n-,tidak,nan,draft_perlu_verifikasi
-A0154,nagihin,menagih,tagih,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0155,ketagih,ketagihan,tagih,ke-,ya,'ketagih' = ketagihan (kecanduan) atau tertagih; biasanya bukan konteks biaya,draft_perlu_verifikasi
-A0156,ngedispen,memberi dispensasi,dispen,nge-,tidak,'dispen' = dispensasi (keringanan/izin khusus),draft_perlu_verifikasi
-A0157,ngedispenin,memberi dispensasi,dispen,nge-...-in,tidak,'dispen' = dispensasi (keringanan/izin khusus),draft_perlu_verifikasi
-A0158,didispen,diberi dispensasi,dispen,di-,tidak,nan,draft_perlu_verifikasi
-A0159,didispenin,diberi dispensasi,dispen,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0160,dispenan,dispensasi,dispen,-an,tidak,nan,draft_perlu_verifikasi
-A0161,ngesubmit,mengumpulkan,submit,nge-,tidak,padanan 'submit' = kumpul/kirim/unggah,draft_perlu_verifikasi
-A0162,ngesubmitin,mengumpulkan,submit,nge-...-in,tidak,padanan 'submit' = kumpul/kirim/unggah,draft_perlu_verifikasi
-A0163,disubmit,dikumpulkan,submit,di-,tidak,nan,draft_perlu_verifikasi
-A0164,disubmitin,dikumpulkan,submit,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0165,kesubmit,terkirim,submit,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0166,submitan,kiriman,submit,-an,tidak,nan,draft_perlu_verifikasi
-A0167,ngepending,menunda,pending,nge-,ya,'ngepending' = menahan proses,draft_perlu_verifikasi
-A0168,ngependingin,menunda,pending,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0169,dipending,ditunda,pending,di-,tidak,nan,draft_perlu_verifikasi
-A0170,dipendingin,ditunda,pending,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0171,kepending,tertunda,pending,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0172,pendingan,penundaan,pending,-an,ya,'pendingan' = hal/pekerjaan yang tertunda,draft_perlu_verifikasi
-A0173,ngeapprove,menyetujui,approve,nge-,tidak,nan,draft_perlu_verifikasi
-A0174,ngeapprovein,menyetujui,approve,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0175,diapprove,disetujui,approve,di-,tidak,nan,draft_perlu_verifikasi
-A0176,diapprovein,disetujui,approve,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0177,keapprove,tersetujui,approve,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0178,approvean,persetujuan,approve,-an,tidak,nan,draft_perlu_verifikasi
-A0179,ngapprove,menyetujui,approve,ng-,tidak,varian ngapprove,draft_perlu_verifikasi
-A0180,ngereject,menolak,reject,nge-,tidak,nan,draft_perlu_verifikasi
-A0181,ngerejectin,menolak,reject,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0182,direject,ditolak,reject,di-,tidak,nan,draft_perlu_verifikasi
-A0183,direjectin,ditolak,reject,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0184,kereject,tertolak,reject,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0185,rejectan,penolakan,reject,-an,tidak,nan,draft_perlu_verifikasi
-A0186,ngerevisi,merevisi,revisi,nge-,tidak,nan,draft_perlu_verifikasi
-A0187,ngerevisiin,merevisi,revisi,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0188,direvisiin,direvisi,revisi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0189,kerevisi,terevisi,revisi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0190,revisian,hasil revisi,revisi,-an,tidak,nan,draft_perlu_verifikasi
-A0191,ngeprint,mencetak,print,nge-,tidak,'print' = cetak,draft_perlu_verifikasi
-A0192,ngeprintin,mencetakkan,print,nge-...-in,tidak,'print' = cetak,draft_perlu_verifikasi
-A0193,diprint,dicetak,print,di-,tidak,nan,draft_perlu_verifikasi
-A0194,diprintin,dicetak,print,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0195,keprint,tercetak,print,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0196,printan,hasil cetak,print,-an,tidak,nan,draft_perlu_verifikasi
-A0197,ngedownload,mengunduh,download,nge-,tidak,nan,draft_perlu_verifikasi
-A0198,ngedownloadin,mengunduhkan,download,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0199,didownload,diunduh,download,di-,tidak,nan,draft_perlu_verifikasi
-A0200,didownloadin,diunduh,download,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0201,kedownload,terunduh,download,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0202,downloadan,unduhan,download,-an,tidak,nan,draft_perlu_verifikasi
-A0203,ngupload,mengunggah,upload,ng-,tidak,nan,draft_perlu_verifikasi
-A0204,nguploadin,mengunggahkan,upload,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0205,diupload,diunggah,upload,di-,tidak,nan,draft_perlu_verifikasi
-A0206,diuploadin,diunggah,upload,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0207,keupload,terunggah,upload,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0208,uploadan,unggahan,upload,-an,tidak,nan,draft_perlu_verifikasi
-A0209,ngescan,memindai,scan,nge-,tidak,'scan' = pindai,draft_perlu_verifikasi
-A0210,ngescanin,memindaikan,scan,nge-...-in,tidak,'scan' = pindai,draft_perlu_verifikasi
-A0211,discan,dipindai,scan,di-,tidak,nan,draft_perlu_verifikasi
-A0212,discanin,dipindai,scan,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0213,kescan,terpindai,scan,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0214,scanan,hasil pindai,scan,-an,tidak,nan,draft_perlu_verifikasi
-A0215,ngelogin,masuk ke akun (login),login,nge-,tidak,nan,draft_perlu_verifikasi
-A0216,ngeloginin,memasukkan ke akun,login,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0217,dilogin,dimasuki akunnya,login,di-,ya,'dilogin' = akun dimasuki/dipakai login (kadang orang lain); relevan keamanan akun,draft_perlu_verifikasi
-A0218,diloginin,dimasuki akunnya,login,di-...-in,ya,'dilogin-in' = dimasukkan ke akun,draft_perlu_verifikasi
-A0219,kelogin,terlogin,login,ke-,ya,'kelogin' = tidak sengaja terlogin (mis. di perangkat lain),draft_perlu_verifikasi
-A0220,loginan,akun login,login,-an,tidak,nan,draft_perlu_verifikasi
-A0221,ngelogout,keluar dari akun (logout),logout,nge-,tidak,nan,draft_perlu_verifikasi
-A0222,ngelogoutin,mengeluarkan dari akun,logout,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0223,dilogout,dikeluarkan dari akun,logout,di-,tidak,nan,draft_perlu_verifikasi
-A0224,dilogoutin,dikeluarkan dari akun,logout,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0225,kelogout,terlogout,logout,ke-,ya,'kelogout' = keluar sendiri tanpa disengaja (sesi habis),draft_perlu_verifikasi
-A0226,ngereset,mengatur ulang,reset,nge-,tidak,nan,draft_perlu_verifikasi
-A0227,ngeresetin,mengatur ulang,reset,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0228,direset,diatur ulang,reset,di-,tidak,nan,draft_perlu_verifikasi
-A0229,diresetin,diatur ulang,reset,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0230,kereset,ter-reset,reset,ke-,ya,'kereset' = tidak sengaja ter-reset atau data hilang,draft_perlu_verifikasi
-A0231,keganti,terganti,ganti,ke-,ya,'keganti' = berganti tanpa pemberitahuan (jadwal/dosen/ruang),draft_perlu_verifikasi
-A0232,gantian,pergantian,ganti,-an,tidak,nan,draft_perlu_verifikasi
-A0233,ngekomplain,mengajukan keluhan,komplain,nge-,tidak,nan,draft_perlu_verifikasi
-A0234,ngekomplainin,mengeluhkan,komplain,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0235,dikomplain,dikeluhkan,komplain,di-,tidak,nan,draft_perlu_verifikasi
-A0236,dikomplainin,dikeluhkan,komplain,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0237,komplainan,keluhan,komplain,-an,tidak,nan,draft_perlu_verifikasi
-A0238,ngehubungin,menghubungi,hubung,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0239,dihubungin,dihubungi,hubung,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0240,kehubung,terhubung,hubung,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0241,nanggepin,menanggapi,tanggep,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0242,ditanggepin,ditanggapi,tanggep,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0243,tanggepan,tanggapan,tanggep,-an,tidak,nan,draft_perlu_verifikasi
-A0244,ngeproses,memproses,proses,nge-,tidak,nan,draft_perlu_verifikasi
-A0245,ngeprosesin,memproses,proses,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0246,diprosesin,diproses,proses,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0247,keproses,terproses,proses,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0248,prosesan,pemrosesan,proses,-an,tidak,nan,draft_perlu_verifikasi
-A0249,ngelayanin,melayani,layan,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0250,dilayanin,dilayani,layan,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0251,kelayan,terlayani,layan,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0252,layanan,pelayanan,layan,-an,tidak,nan,draft_perlu_verifikasi
-A0253,ngetransfer,mentransfer,transfer,nge-,tidak,nan,draft_perlu_verifikasi
-A0254,ngetransferin,mentransfer,transfer,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0255,ditransferin,ditransfer,transfer,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0256,ketransfer,tertransfer,transfer,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0257,ngeverifikasi,memverifikasi,verifikasi,nge-,tidak,nan,draft_perlu_verifikasi
-A0258,ngeverifikasiin,memverifikasi,verifikasi,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0259,diverifikasiin,diverifikasi,verifikasi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0260,keverifikasi,terverifikasi,verifikasi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0261,ngeinput,memasukkan data,input,nge-,tidak,nan,draft_perlu_verifikasi
-A0262,ngeinputin,memasukkan data,input,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0263,diinput,dimasukkan,input,di-,tidak,nan,draft_perlu_verifikasi
-A0264,diinputin,dimasukkan,input,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0265,ngehapus,menghapus,hapus,nge-,tidak,nan,draft_perlu_verifikasi
-A0266,ngehapusin,menghapus,hapus,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0267,ngeblokir,memblokir,blokir,nge-,tidak,nan,draft_perlu_verifikasi
-A0268,ngeblokirin,memblokir,blokir,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0269,diblokirin,diblokir,blokir,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0270,blokiran,pemblokiran,blokir,-an,tidak,nan,draft_perlu_verifikasi
-A0271,ngeblock,memblokir,block,nge-,tidak,nan,draft_perlu_verifikasi
-A0272,ngeblockin,memblokir,block,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0273,diblock,diblokir,block,di-,tidak,nan,draft_perlu_verifikasi
-A0274,diblockin,diblokir,block,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0275,keblock,terblokir,block,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0276,nolak,menolak,tolak,n-,tidak,nan,draft_perlu_verifikasi
-A0277,nolakin,menolak,tolak,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0278,ditolakin,ditolak,tolak,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0279,tolakan,penolakan,tolak,-an,tidak,nan,draft_perlu_verifikasi
-A0280,nunda,menunda,tunda,n-,tidak,nan,draft_perlu_verifikasi
-A0281,nundain,menunda,tunda,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0282,ditundain,ditunda,tunda,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0283,tundaan,penundaan,tunda,-an,tidak,nan,draft_perlu_verifikasi
-A0284,ndaftar,mendaftar,daftar,n-,ya,'ndaftar' = mendaftar (diri sendiri); 'daftarin' = mendaftarkan (orang lain),draft_perlu_verifikasi
-A0285,ndaftarin,mendaftarkan,daftar,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0286,didaftarin,didaftar,daftar,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0287,kedaftar,terdaftar,daftar,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0288,daftaran,pendaftaran,daftar,-an,tidak,nan,draft_perlu_verifikasi
-A0289,mbayar,membayar,bayar,m-,tidak,nan,draft_perlu_verifikasi
-A0290,mbayarin,membayarkan,bayar,m-...-in,tidak,nan,draft_perlu_verifikasi
-A0291,kebayar,terbayar,bayar,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0292,kekirim,terkirim,kirim,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0293,dicekin,dicek,cek,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0294,kecek,tercek,cek,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0295,cekan,pengecekan,cek,-an,tidak,nan,draft_perlu_verifikasi
-A0296,ngekonfirmasi,mengonfirmasi,konfirmasi,nge-,tidak,nan,draft_perlu_verifikasi
-A0297,ngekonfirmasiin,mengonfirmasi,konfirmasi,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0298,kekonfirmasi,terkonfirmasi,konfirmasi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0299,ngupdate,memperbarui,update,ng-,tidak,nan,draft_perlu_verifikasi
-A0300,ngupdatein,memperbarui,update,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0301,diupdatein,diperbarui,update,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0302,keupdate,terperbarui,update,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0303,updatean,pembaruan,update,-an,tidak,nan,draft_perlu_verifikasi
-A0304,ngeupdate,memperbarui,update,nge-,tidak,varian ngeupdate,draft_perlu_verifikasi
-A0305,ngubahin,mengubah,ubah,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0306,diubahin,diubah,ubah,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0307,keubah,terubah,ubah,ke-,ya,'keubah' = berubah tanpa disengaja/tanpa pemberitahuan,draft_perlu_verifikasi
-A0308,ubahan,perubahan,ubah,-an,tidak,nan,draft_perlu_verifikasi
-A0309,ngoreksi,mengoreksi,koreksi,ng-,tidak,nan,draft_perlu_verifikasi
-A0310,ngoreksiin,mengoreksi,koreksi,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0311,dikoreksiin,dikoreksi,koreksi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0312,kekoreksi,terkoreksi,koreksi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0313,koreksian,hasil koreksi,koreksi,-an,tidak,nan,draft_perlu_verifikasi
-A0314,ngisi,mengisi,isi,ng-,tidak,nan,draft_perlu_verifikasi
-A0315,ngisiin,mengisi,isi,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0316,diisiin,diisi,isi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0317,keisi,terisi,isi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0318,nyetak,mencetak,cetak,ny-,tidak,nan,draft_perlu_verifikasi
-A0319,nyetakin,mencetak,cetak,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0320,dicetakin,dicetak,cetak,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0321,kecetak,tercetak,cetak,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0322,nyimpen,menyimpan,simpen,ny-,tidak,nan,draft_perlu_verifikasi
-A0323,nyimpenin,menyimpan,simpen,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0324,disimpen,disimpan,simpen,di-,tidak,nan,draft_perlu_verifikasi
-A0325,disimpenin,disimpan,simpen,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0326,kesimpen,tersimpan,simpen,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0327,simpenan,simpanan,simpen,-an,ya,'simpenan' = simpanan/tabungan,draft_perlu_verifikasi
-A0328,ngumpul,berkumpul,kumpul,ng-,ya,'ngumpul' = berkumpul; 'ngumpul tugas' = mengumpulkan,draft_perlu_verifikasi
-A0329,dikumpul,dikumpulkan,kumpul,di-,tidak,nan,draft_perlu_verifikasi
-A0330,kekumpul,terkumpul,kumpul,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0331,nyalin,menyalin,salin,ny-,tidak,nan,draft_perlu_verifikasi
-A0332,nyalinin,menyalin,salin,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0333,disalinin,disalin,salin,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0334,kesalin,tersalin,salin,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0335,ngefoto,memotret,foto,nge-,tidak,nan,draft_perlu_verifikasi
-A0336,ngefotoin,memotret,foto,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0337,difotoin,difoto,foto,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0338,kefoto,terfoto,foto,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0339,fotoan,hasil foto,foto,-an,tidak,nan,draft_perlu_verifikasi
-A0340,ngefotokopi,memfotokopi,fotokopi,nge-,tidak,nan,draft_perlu_verifikasi
-A0341,ngefotokopiin,memfotokopi,fotokopi,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0342,difotokopiin,difotokopi,fotokopi,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0343,kefotokopi,terfotokopi,fotokopi,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0344,fotokopian,hasil fotokopi,fotokopi,-an,tidak,nan,draft_perlu_verifikasi
-A0345,ngaktifin,mengaktifkan,aktif,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0346,diaktifin,diaktifkan,aktif,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0347,keaktif,teraktifkan,aktif,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0348,aktifan,aktivasi,aktif,-an,tidak,nan,draft_perlu_verifikasi
-A0349,nonaktifin,menonaktifkan,nonaktif,n-in,tidak,nan,draft_perlu_verifikasi
-A0350,dinonaktifin,dinonaktifkan,nonaktif,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0351,kenonaktif,ternonaktifkan,nonaktif,ke-,ya,'kenonaktif' = akun/status ternonaktifkan tanpa pemberitahuan,draft_perlu_verifikasi
-A0352,nonaktifan,penonaktifan,nonaktif,-an,tidak,nan,draft_perlu_verifikasi
-A0353,ngebuka,membuka,buka,nge-,tidak,nan,draft_perlu_verifikasi
-A0354,ngebukain,membukakan,buka,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0355,dibukain,dibuka,buka,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0356,kebuka,terbuka,buka,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0357,mbuka,membuka,buka,m-,tidak,varian mbuka,draft_perlu_verifikasi
-A0358,nutup,menutup,tutup,n-,tidak,nan,draft_perlu_verifikasi
-A0359,nutupin,menutup,tutup,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0360,ditutupin,ditutup,tutup,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0361,ketutup,tertutup,tutup,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0362,tutupan,penutupan,tutup,-an,tidak,nan,draft_perlu_verifikasi
-A0363,ngeinstall,memasang,install,nge-,tidak,nan,draft_perlu_verifikasi
-A0364,ngeinstallin,memasangkan,install,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0365,diinstall,dipasang,install,di-,tidak,nan,draft_perlu_verifikasi
-A0366,diinstallin,dipasang,install,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0367,keinstall,terpasang,install,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0368,ngerestart,memulai ulang,restart,nge-,tidak,nan,draft_perlu_verifikasi
-A0369,ngerestartin,memulai ulang,restart,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0370,direstart,dimulai ulang,restart,di-,tidak,nan,draft_perlu_verifikasi
-A0371,direstartin,dimulai ulang,restart,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0372,kerestart,ter-restart,restart,ke-,ya,'kerestart' = restart sendiri tanpa disengaja,draft_perlu_verifikasi
-A0373,ngerefresh,memuat ulang,refresh,nge-,tidak,nan,draft_perlu_verifikasi
-A0374,ngerefreshin,memuat ulang,refresh,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0375,direfresh,dimuat ulang,refresh,di-,tidak,nan,draft_perlu_verifikasi
-A0376,direfreshin,dimuat ulang,refresh,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0377,kerefresh,termuat ulang,refresh,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0378,ngereload,memuat ulang,reload,nge-,tidak,nan,draft_perlu_verifikasi
-A0379,ngereloadin,memuat ulang,reload,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0380,direload,dimuat ulang,reload,di-,tidak,nan,draft_perlu_verifikasi
-A0381,direloadin,dimuat ulang,reload,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0382,kereload,termuat ulang,reload,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0383,ngeedit,menyunting,edit,nge-,tidak,nan,draft_perlu_verifikasi
-A0384,ngeeditin,menyunting,edit,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0385,diedit,disunting,edit,di-,tidak,nan,draft_perlu_verifikasi
-A0386,dieditin,disunting,edit,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0387,keedit,tersunting,edit,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0388,editan,hasil suntingan,edit,-an,tidak,nan,draft_perlu_verifikasi
-A0389,nyalahin,menyalahkan,salah,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0390,disalahin,disalahkan,salah,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0391,nyelip,menyelip,selip,ny-,tidak,nan,draft_perlu_verifikasi
-A0392,nyelipin,menyelipkan,selip,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0393,diselip,diselipkan,selip,di-,tidak,nan,draft_perlu_verifikasi
-A0394,diselipin,diselipkan,selip,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0395,keselip,terselip,selip,ke-,ya,'keselip' = terselip (berkas/pesan terlewat) atau terselip di antara tumpukan,draft_perlu_verifikasi
-A0396,ngedobel,menggandakan,dobel,nge-,tidak,nan,draft_perlu_verifikasi
-A0397,ngedobelin,menggandakan,dobel,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0398,didobel,digandakan,dobel,di-,tidak,nan,draft_perlu_verifikasi
-A0399,didobelin,digandakan,dobel,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0400,kedobel,tercatat ganda,dobel,ke-,ya,'kedobel' = tercatat/terbayar/ter-input ganda,draft_perlu_verifikasi
-A0401,nabrak,menabrak,tabrak,n-,tidak,nan,draft_perlu_verifikasi
-A0402,nabrakin,menabrakkan,tabrak,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0403,ditabrakin,ditabrak,tabrak,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0404,ketabrak,bertabrakan (jadwal bentrok),tabrak,ke-,ya,'ketabrak' = jadwal bentrok atau tertabrak (kecelakaan); di domain KRS biasanya bentrok,draft_perlu_verifikasi
-A0405,ngegeser,menggeser,geser,nge-,tidak,nan,draft_perlu_verifikasi
-A0406,ngegeserin,menggeser,geser,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0407,digeserin,digeser,geser,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0408,kegeser,tergeser,geser,ke-,ya,'kegeser' = jadwal/kelas tergeser tanpa pemberitahuan,draft_perlu_verifikasi
-A0409,ngitung,menghitung,hitung,ng-,tidak,nan,draft_perlu_verifikasi
-A0410,ngitungin,menghitung,hitung,ng-...-in,tidak,nan,draft_perlu_verifikasi
-A0411,dihitungin,dihitung,hitung,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0412,kehitung,terhitung,hitung,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0413,ngejadwalin,menjadwalkan,jadwal,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0414,dijadwalin,dijadwalkan,jadwal,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0415,kejadwal,terjadwal,jadwal,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0416,jadwalan,penjadwalan,jadwal,-an,tidak,nan,draft_perlu_verifikasi
-A0417,ngegagalin,menggagalkan,gagal,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0418,digagalin,digagalkan,gagal,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0419,ngelulusin,meluluskan,lulus,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0420,dilulusin,diluluskan,lulus,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0421,nyariin,mencarikan,cari,ny-...-in,ya,'nyariin' = mencarikan atau mencari (mencari saya),draft_perlu_verifikasi
-A0422,dicariin,dicari,cari,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0423,nyatet,mencatat,catet,ny-,tidak,nan,draft_perlu_verifikasi
-A0424,nyatetin,mencatat,catet,ny-...-in,tidak,nan,draft_perlu_verifikasi
-A0425,dicatet,dicatat,catet,di-,tidak,nan,draft_perlu_verifikasi
-A0426,dicatetin,dicatat,catet,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0427,kecatet,tercatat,catet,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0428,catetan,catatan,catet,-an,tidak,nan,draft_perlu_verifikasi
-A0429,nuker,menukar,tuker,n-,tidak,nan,draft_perlu_verifikasi
-A0430,nukerin,menukar,tuker,n-...-in,tidak,nan,draft_perlu_verifikasi
-A0431,dituker,ditukar,tuker,di-,tidak,nan,draft_perlu_verifikasi
-A0432,ditukerin,ditukar,tuker,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0433,ketuker,tertukar,tuker,ke-,ya,'ketuker' = tertukar (data/berkas/nilai tertukar),draft_perlu_verifikasi
-A0434,ngegabung,bergabung,gabung,nge-,ya,'ngegabung' = bergabung atau menggabungkan,draft_perlu_verifikasi
-A0435,ngegabungin,menggabungkan,gabung,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0436,digabung,digabungkan,gabung,di-,tidak,nan,draft_perlu_verifikasi
-A0437,digabungin,digabungkan,gabung,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0438,kegabung,tergabung,gabung,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0439,ngepisah,memisahkan,pisah,nge-,tidak,nan,draft_perlu_verifikasi
-A0440,ngepisahin,memisahkan,pisah,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0441,dipisah,dipisahkan,pisah,di-,tidak,nan,draft_perlu_verifikasi
-A0442,dipisahin,dipisahkan,pisah,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0443,kepisah,terpisah,pisah,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0444,ngekunci,mengunci,kunci,nge-,tidak,nan,draft_perlu_verifikasi
-A0445,ngekunciin,mengunci,kunci,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0446,dikunciin,dikunci,kunci,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0447,kekunci,terkunci,kunci,ke-,ya,'kekunci' = terkunci (akun/pintu),draft_perlu_verifikasi
-A0448,ngemacetin,memacetkan,macet,nge-...-in,tidak,nan,draft_perlu_verifikasi
-A0449,dimacetin,dimacetkan,macet,di-...-in,tidak,nan,draft_perlu_verifikasi
-A0450,kemacet,macet,macet,ke-,tidak,pasif tak sengaja (ke-): kejadian di luar kendali pelaku,draft_perlu_verifikasi
-A0451,pendingnya,tertundanya,pending,-nya,tidak,nan,draft_perlu_verifikasi
-A0452,lemotnya,lambatnya,lemot,-nya,tidak,nan,draft_perlu_verifikasi
-A0453,errornya,kesalahannya,error,-nya,tidak,campur kode,draft_perlu_verifikasi
-A0454,ribetnya,rumitnya,ribet,-nya,tidak,nan,draft_perlu_verifikasi
-A0455,dispennya,dispensasinya,dispen,-nya,tidak,nan,draft_perlu_verifikasi
-A0456,approvenya,persetujuannya,approve,-nya,tidak,nan,draft_perlu_verifikasi
-A0457,rejectnya,penolakannya,reject,-nya,tidak,nan,draft_perlu_verifikasi
-A0458,printnya,hasil cetaknya,print,-nya,tidak,nan,draft_perlu_verifikasi
-A0459,submitnya,pengumpulannya,submit,-nya,tidak,nan,draft_perlu_verifikasi
-A0460,loginnya,proses masuknya,login,-nya,tidak,nan,draft_perlu_verifikasi
-A0461,resetnya,pengaturan ulangnya,reset,-nya,tidak,nan,draft_perlu_verifikasi
-A0462,downloadnya,unduhannya,download,-nya,tidak,nan,draft_perlu_verifikasi
-A0463,uploadnya,unggahannya,upload,-nya,tidak,nan,draft_perlu_verifikasi
-A0464,lockannya,penguncian,lock,-an-nya,tidak,nan,draft_perlu_verifikasi
-A0465,nunggu-nunggu,menunggu-nunggu,tunggu,reduplikasi n-,tidak,nan,draft_perlu_verifikasi
-A0466,ngecek-ngecek,mengecek berulang,cek,reduplikasi nge-,tidak,nan,draft_perlu_verifikasi
-A0467,kelempar-lempar,terlempar-lempar,lempar,ke-...reduplikasi,tidak,dilempar antarunit tanpa penyelesaian,draft_perlu_verifikasi
-A0468,keoper,terlempar ke unit lain,oper,ke-,ya,'keoper' = terlempar/diarahkan ke unit lain,draft_perlu_verifikasi
-A0469,dilockkan,dikunci,lock,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0470,didropkan,digugurkan,drop,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0471,disubmitkan,dikumpulkan,submit,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0472,dipendingkan,ditunda,pending,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0473,diapprovekan,disetujui,approve,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0474,direjectkan,ditolak,reject,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0475,direvisikan,direvisi,revisi,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0476,diprintkan,dicetak,print,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0477,didownloadkan,diunduh,download,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0478,diuploadkan,diunggah,upload,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0479,discankan,dipindai,scan,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0480,diresetkan,diatur ulang,reset,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0481,dikomplainkan,dikeluhkan,komplain,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0482,ditransferkan,ditransfer,transfer,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0483,diverifikasikan,diverifikasi,verifikasi,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0484,diinputkan,dimasukkan,input,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0485,diblockkan,diblokir,block,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0486,diinstallkan,dipasang,install,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0487,direstartkan,dimulai ulang,restart,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0488,direfreshkan,dimuat ulang,refresh,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0489,dieditkan,disunting,edit,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0490,diupdatekan,diperbarui,update,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0491,dikonfirmasikan,dikonfirmasi,konfirmasi,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0492,dicekkan,diperiksa,cek,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0493,difotokan,difoto,foto,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0494,difotokopikan,difotokopi,fotokopi,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0495,didobelkan,digandakan,dobel,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0496,dicancelkan,dibatalkan,cancel,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0497,diclosekan,ditutup,close,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
-A0498,diacckan,disetujui,acc,di-...-kan,tidak,bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,draft_perlu_verifikasi
+A0001,Ngerjain,Mengerjakan,Kerja,Nge-,Ya,Juga 'mengerjai' (mengakali/mengerjai orang): 'dosen ngerjain mahasiswa',Draft_perlu_verifikasi
+A0002,Dikerjain,Dikerjakan,Kerja,Di-...-in,Ya,Juga 'dikerjai' (dikibuli),Draft_perlu_verifikasi
+A0003,Ngurus,Mengurus,Urus,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0004,Ngurusin,Mengurus,Urus,Nge-...-in,Tidak,'ngurusin' juga 'mengurusi',Draft_perlu_verifikasi
+A0005,Diurusin,Diurus,Urus,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0006,Nyari,Mencari,Cari,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0007,Nanya,Bertanya,Tanya,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0008,Nanyain,Menanyakan,Tanya,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0009,Ditanyain,Ditanyakan,Tanya,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0010,Nulis,Menulis,Tulis,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0011,Ngirim,Mengirim,Kirim,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0012,Ngirimin,Mengirimkan,Kirim,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0013,Dikirimin,Dikirimkan,Kirim,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0014,Nunggu,Menunggu,Tunggu,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0015,Nungguin,Menunggu,Tunggu,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0016,Ditungguin,Ditunggu,Tunggu,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0017,Ngeluh,Mengeluh,Keluh,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0018,Ngeluhin,Mengeluhkan,Keluh,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0019,Ngomong,Berbicara,Omong,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0020,Ngasih,Memberi,Kasih,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0021,Dikasih,Diberi,Kasih,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0022,Dikasih tau,Diberi tahu,Kasih tahu,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0023,Ngabarin,Mengabari,Kabar,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0024,Ngecek,Mengecek,Cek,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0025,Dicek,Diperiksa,Cek,Di-,Tidak,'dicek' sudah lazim; opsional diubah,Draft_perlu_verifikasi
+A0026,Ngecekin,Memeriksa,Cek,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0027,Ngebantu,Membantu,Bantu,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0028,Bantuin,Membantu,Bantu,In,Tidak,Nan,Draft_perlu_verifikasi
+A0029,Dibantuin,Dibantu,Bantu,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0030,Ngejelasin,Menjelaskan,Jelas,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0031,Jelasin,Menjelaskan,Jelas,In,Tidak,Nan,Draft_perlu_verifikasi
+A0032,Dijelasin,Dijelaskan,Jelas,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0033,Nyelesein,Menyelesaikan,Selesai,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0034,Diselesein,Diselesaikan,Selesai,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0035,Beresin,Membereskan,Beres,In,Tidak,Nan,Draft_perlu_verifikasi
+A0036,Benerin,Memperbaiki,Benar,In,Tidak,Nan,Draft_perlu_verifikasi
+A0037,Ngebenerin,Memperbaiki,Benar,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0038,Betulin,Memperbaiki,Betul,In,Tidak,Nan,Draft_perlu_verifikasi
+A0039,Dibenerin,Diperbaiki,Benar,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0040,Nyampein,Menyampaikan,Sampai,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0041,Disampein,Disampaikan,Sampai,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0042,Nyuruh,Menyuruh,Suruh,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0043,Dibatalin,Dibatalkan,Batal,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0044,Ngebatalin,Membatalkan,Batal,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0045,Dihapusin,Dihapus,Hapus,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0046,Dibalesin,Dibalas,Balas,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0047,Dibales,Dibalas,Balas,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0048,Ngebales,Membalas,Balas,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0049,Dijawabin,Dijawab,Jawab,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0050,Ngejawab,Menjawab,Jawab,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0051,Dibayarin,Dibayarkan,Bayar,Di-...-in,Ya,Juga 'dibayari' (ditraktir),Draft_perlu_verifikasi
+A0052,Bayarin,Membayarkan,Bayar,In,Ya,Juga 'membayari',Draft_perlu_verifikasi
+A0053,Ngelunasin,Melunasi,Lunas,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0054,Dilunasin,Dilunasi,Lunas,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0055,Ngajuin,Mengajukan,Ajukan,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0056,Diajuin,Diajukan,Ajukan,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0057,Ngumpulin,Mengumpulkan,Kumpul,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0058,Dikumpulin,Dikumpulkan,Kumpul,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0059,Ngelapor,Melapor,Lapor,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0060,Ngelaporin,Melaporkan,Lapor,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0061,Dilaporin,Dilaporkan,Lapor,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0062,Ngadu,Mengadu,Adu,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0063,Ngaduin,Mengadukan,Adu,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0064,Diaduin,Diadukan,Adu,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0065,Ngeluarin,Mengeluarkan,Keluar,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0066,Dikeluarin,Dikeluarkan,Keluar,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0067,Keliatan,Terlihat,Lihat,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0068,Kedengeran,Terdengar,Dengar,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0069,Ketinggalan,Tertinggal,Tinggal,Ke-...-an,Ya,Juga 'ketinggalan (info/jadwal/kelas)',Draft_perlu_verifikasi
+A0070,Kelewat,Terlewat,Lewat,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0071,Kelupaan,Terlupa,Lupa,Ke-...-an,Tidak,Nan,Draft_perlu_verifikasi
+A0072,Kepake,Terpakai,Pakai,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0073,Ketemu,Bertemu,Temu,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0074,Ketauan,Ketahuan,Tahu,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0075,Kejebak,Terjebak,Jebak,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0076,Keblokir,Terblokir,Blokir,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0077,Kehapus,Terhapus,Hapus,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0078,Keinput,Terinput,Input,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0079,Ketolak,Tertolak,Tolak,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0080,Ketunda,Tertunda,Tunda,Ke-,Tidak,Nan,Draft_perlu_verifikasi
+A0081,Ngobrol,Bercakap-cakap,Obrol,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0082,Ngebahas,Membahas,Bahas,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0083,Ngejar,Mengejar,Jar,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0084,Ngerasa,Merasa,Rasa,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0085,Ngerasain,Merasakan,Rasa,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0086,Dirasain,Dirasakan,Rasa,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0087,Ngalamin,Mengalami,Alam,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0088,Dialamin,Dialami,Alam,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0089,Ngubah,Mengubah,Ubah,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0090,Ngerubah,Mengubah,Ubah,Nge-,Tidak,'merubah' tidak baku,Draft_perlu_verifikasi
+A0091,Ngeganti,Mengganti,Ganti,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0092,Ngegantiin,Menggantikan,Ganti,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0093,Digantiin,Digantikan,Ganti,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0094,Ngejanjiin,Menjanjikan,Janji,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0095,Dijanjiin,Dijanjikan,Janji,Di-...-in,Tidak,Sering konteks keluhan: dijanjikan tapi tidak terealisasi,Draft_perlu_verifikasi
+A0096,Ngecewain,Mengecewakan,Kecewa,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0097,Dikecewain,Dikecewakan,Kecewa,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0098,Ngerugiin,Merugikan,Rugi,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0099,Dirugiin,Dirugikan,Rugi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0100,Ngerepotin,Merepotkan,Repot,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0101,Ngurangin,Mengurangi,Kurang,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0102,Dikurangin,Dikurangi,Kurang,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0103,Nambahin,Menambahkan,Tambah,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0104,Ditambahin,Ditambahkan,Tambah,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0105,Ngertiin,Memahami,Erti,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0106,Bikin,Membuat,Bikin,(tanpa afiks),Ya,'bikin' = membuat atau menyebabkan ('bikin stres'),Draft_perlu_verifikasi
+A0107,Bikinin,Membuatkan,Bikin,In,Tidak,Nan,Draft_perlu_verifikasi
+A0108,Dibikin,Dibuat,Bikin,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0109,Dibikinin,Dibuatkan,Bikin,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0110,Dianter,Diantar,Antar,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0111,Nganter,Mengantar,Antar,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0112,Dianterin,Diantarkan,Antar,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0113,Ngantri,Mengantre,Antre,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0114,Ditagihin,Ditagih,Tagih,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0115,Dikonfirmasiin,Dikonfirmasi,Konfirmasi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0116,Diproses in,Diproses,Proses,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0117,Ditelp,Ditelepon,Telepon,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0118,Ditelpon,Ditelepon,Telepon,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0119,Dicall,Ditelepon,Call,Di-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0120,Dichat,Dikirimi pesan,Chat,Di-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0121,Ngechat,Mengirim pesan,Chat,Nge-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0122,Ngecall,Menelepon,Call,Nge-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0123,Nge-chat,Mengirim pesan,Chat,Nge-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0124,Diclose,Ditutup,Close,Di-,Tidak,Campur kode; tiket diclose = ditutup,Draft_perlu_verifikasi
+A0125,Diupdate,Diperbarui,Update,Di-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0126,Dicancel,Dibatalkan,Cancel,Di-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0127,Diinfo,Diinformasikan,Info,Di-,Tidak,Campur kode,Draft_perlu_verifikasi
+A0128,Diinfoin,Diinformasikan,Info,Di-...-in,Tidak,Campur kode,Draft_perlu_verifikasi
+A0129,Disuruh,Disuruh,Suruh,Di-,Tidak,Sudah baku; hanya untuk kelengkapan pola,Draft_perlu_verifikasi
+A0130,Dimundurin,Dimundurkan,Mundur,Di-...-in,Tidak,Jadwal diundur/dimundurkan,Draft_perlu_verifikasi
+A0131,Diundur,Diundurkan,Undur,Di-,Tidak,Jadwal ujian/sidang diundur; tidak perlu diubah,Draft_perlu_verifikasi
+A0132,Dipercepat,Dipercepat,Cepat,Di-,Tidak,Sudah baku,Draft_perlu_verifikasi
+A0133,Dioper,Dilempar antarunit,Oper,Di-,Ya,Bisa juga 'dioper' bola; di kampus = dilempar antarunit,Draft_perlu_verifikasi
+A0134,Ngelock,Mengunci,Lock,Nge-,Tidak,Padanan 'lock' = kunci,Draft_perlu_verifikasi
+A0135,Ngelockin,Mengunci,Lock,Nge-...-in,Tidak,Padanan 'lock' = kunci,Draft_perlu_verifikasi
+A0136,Dilock,Dikunci,Lock,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0137,Dilockin,Dikunci,Lock,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0138,Kelock,Terkunci,Lock,Ke-,Ya,'kelock' = terkunci atau terblokir; akun/KRS 'kelock' perlu dibedakan dari 'keblokir',Draft_perlu_verifikasi
+A0139,Lockan,Penguncian,Lock,An,Tidak,Nan,Draft_perlu_verifikasi
+A0140,Ngedrop,Menggugurkan (mata kuliah),Drop,Nge-,Ya,'ngedrop' = menarik/membatalkan MK; bukan 'drop out',Draft_perlu_verifikasi
+A0141,Ngedropin,Menggugurkan,Drop,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0142,Didrop,Digugurkan,Drop,Di-,Ya,"'didrop' = MK dibatalkan, atau mahasiswa dikeluarkan (DO)",Draft_perlu_verifikasi
+A0143,Didropin,Digugurkan,Drop,Di-...-in,Ya,'didropin' = dibatalkan/dikeluarkan,Draft_perlu_verifikasi
+A0144,Kedrop,Tergugur,Drop,Ke-,Ya,'kedrop' = gugur dari MK atau ter-drop sistem tanpa sengaja,Draft_perlu_verifikasi
+A0145,Dropan,Pengguguran,Drop,An,Tidak,Nan,Draft_perlu_verifikasi
+A0146,Ngulang,Mengulang,Ulang,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0147,Ngulangin,Mengulangi,Ulang,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0148,Diulangin,Diulang,Ulang,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0149,Keulang,Terulang,Ulang,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0150,Nyicil,Mencicil,Cicil,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0151,Nyicilin,Mencicil,Cicil,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0152,Dicicilin,Dicicil,Cicil,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0153,Nagih,Menagih,Tagih,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0154,Nagihin,Menagih,Tagih,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0155,Ketagih,Ketagihan,Tagih,Ke-,Ya,'ketagih' = ketagihan (kecanduan) atau tertagih; biasanya bukan konteks biaya,Draft_perlu_verifikasi
+A0156,Ngedispen,Memberi dispensasi,Dispen,Nge-,Tidak,'dispen' = dispensasi (keringanan/izin khusus),Draft_perlu_verifikasi
+A0157,Ngedispenin,Memberi dispensasi,Dispen,Nge-...-in,Tidak,'dispen' = dispensasi (keringanan/izin khusus),Draft_perlu_verifikasi
+A0158,Didispen,Diberi dispensasi,Dispen,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0159,Didispenin,Diberi dispensasi,Dispen,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0160,Dispenan,Dispensasi,Dispen,An,Tidak,Nan,Draft_perlu_verifikasi
+A0161,Ngesubmit,Mengumpulkan,Submit,Nge-,Tidak,Padanan 'submit' = kumpul/kirim/unggah,Draft_perlu_verifikasi
+A0162,Ngesubmitin,Mengumpulkan,Submit,Nge-...-in,Tidak,Padanan 'submit' = kumpul/kirim/unggah,Draft_perlu_verifikasi
+A0163,Disubmit,Dikumpulkan,Submit,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0164,Disubmitin,Dikumpulkan,Submit,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0165,Kesubmit,Terkirim,Submit,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0166,Submitan,Kiriman,Submit,An,Tidak,Nan,Draft_perlu_verifikasi
+A0167,Ngepending,Menunda,Pending,Nge-,Ya,'ngepending' = menahan proses,Draft_perlu_verifikasi
+A0168,Ngependingin,Menunda,Pending,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0169,Dipending,Ditunda,Pending,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0170,Dipendingin,Ditunda,Pending,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0171,Kepending,Tertunda,Pending,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0172,Pendingan,Penundaan,Pending,An,Ya,'pendingan' = hal/pekerjaan yang tertunda,Draft_perlu_verifikasi
+A0173,Ngeapprove,Menyetujui,Approve,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0174,Ngeapprovein,Menyetujui,Approve,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0175,Diapprove,Disetujui,Approve,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0176,Diapprovein,Disetujui,Approve,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0177,Keapprove,Tersetujui,Approve,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0178,Approvean,Persetujuan,Approve,An,Tidak,Nan,Draft_perlu_verifikasi
+A0179,Ngapprove,Menyetujui,Approve,Ng-,Tidak,Varian ngapprove,Draft_perlu_verifikasi
+A0180,Ngereject,Menolak,Reject,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0181,Ngerejectin,Menolak,Reject,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0182,Direject,Ditolak,Reject,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0183,Direjectin,Ditolak,Reject,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0184,Kereject,Tertolak,Reject,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0185,Rejectan,Penolakan,Reject,An,Tidak,Nan,Draft_perlu_verifikasi
+A0186,Ngerevisi,Merevisi,Revisi,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0187,Ngerevisiin,Merevisi,Revisi,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0188,Direvisiin,Direvisi,Revisi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0189,Kerevisi,Terevisi,Revisi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0190,Revisian,Hasil revisi,Revisi,An,Tidak,Nan,Draft_perlu_verifikasi
+A0191,Ngeprint,Mencetak,Print,Nge-,Tidak,'print' = cetak,Draft_perlu_verifikasi
+A0192,Ngeprintin,Mencetakkan,Print,Nge-...-in,Tidak,'print' = cetak,Draft_perlu_verifikasi
+A0193,Diprint,Dicetak,Print,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0194,Diprintin,Dicetak,Print,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0195,Keprint,Tercetak,Print,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0196,Printan,Hasil cetak,Print,An,Tidak,Nan,Draft_perlu_verifikasi
+A0197,Ngedownload,Mengunduh,Download,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0198,Ngedownloadin,Mengunduhkan,Download,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0199,Didownload,Diunduh,Download,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0200,Didownloadin,Diunduh,Download,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0201,Kedownload,Terunduh,Download,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0202,Downloadan,Unduhan,Download,An,Tidak,Nan,Draft_perlu_verifikasi
+A0203,Ngupload,Mengunggah,Upload,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0204,Nguploadin,Mengunggahkan,Upload,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0205,Diupload,Diunggah,Upload,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0206,Diuploadin,Diunggah,Upload,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0207,Keupload,Terunggah,Upload,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0208,Uploadan,Unggahan,Upload,An,Tidak,Nan,Draft_perlu_verifikasi
+A0209,Ngescan,Memindai,Scan,Nge-,Tidak,'scan' = pindai,Draft_perlu_verifikasi
+A0210,Ngescanin,Memindaikan,Scan,Nge-...-in,Tidak,'scan' = pindai,Draft_perlu_verifikasi
+A0211,Discan,Dipindai,Scan,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0212,Discanin,Dipindai,Scan,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0213,Kescan,Terpindai,Scan,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0214,Scanan,Hasil pindai,Scan,An,Tidak,Nan,Draft_perlu_verifikasi
+A0215,Ngelogin,Masuk ke akun (login),Login,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0216,Ngeloginin,Memasukkan ke akun,Login,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0217,Dilogin,Dimasuki akunnya,Login,Di-,Ya,'dilogin' = akun dimasuki/dipakai login (kadang orang lain); relevan keamanan akun,Draft_perlu_verifikasi
+A0218,Diloginin,Dimasuki akunnya,Login,Di-...-in,Ya,'dilogin-in' = dimasukkan ke akun,Draft_perlu_verifikasi
+A0219,Kelogin,Terlogin,Login,Ke-,Ya,'kelogin' = tidak sengaja terlogin (mis. di perangkat lain),Draft_perlu_verifikasi
+A0220,Loginan,Akun login,Login,An,Tidak,Nan,Draft_perlu_verifikasi
+A0221,Ngelogout,Keluar dari akun (logout),Logout,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0222,Ngelogoutin,Mengeluarkan dari akun,Logout,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0223,Dilogout,Dikeluarkan dari akun,Logout,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0224,Dilogoutin,Dikeluarkan dari akun,Logout,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0225,Kelogout,Terlogout,Logout,Ke-,Ya,'kelogout' = keluar sendiri tanpa disengaja (sesi habis),Draft_perlu_verifikasi
+A0226,Ngereset,Mengatur ulang,Reset,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0227,Ngeresetin,Mengatur ulang,Reset,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0228,Direset,Diatur ulang,Reset,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0229,Diresetin,Diatur ulang,Reset,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0230,Kereset,Ter-reset,Reset,Ke-,Ya,'kereset' = tidak sengaja ter-reset atau data hilang,Draft_perlu_verifikasi
+A0231,Keganti,Terganti,Ganti,Ke-,Ya,'keganti' = berganti tanpa pemberitahuan (jadwal/dosen/ruang),Draft_perlu_verifikasi
+A0232,Gantian,Pergantian,Ganti,An,Tidak,Nan,Draft_perlu_verifikasi
+A0233,Ngekomplain,Mengajukan keluhan,Komplain,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0234,Ngekomplainin,Mengeluhkan,Komplain,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0235,Dikomplain,Dikeluhkan,Komplain,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0236,Dikomplainin,Dikeluhkan,Komplain,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0237,Komplainan,Keluhan,Komplain,An,Tidak,Nan,Draft_perlu_verifikasi
+A0238,Ngehubungin,Menghubungi,Hubung,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0239,Dihubungin,Dihubungi,Hubung,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0240,Kehubung,Terhubung,Hubung,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0241,Nanggepin,Menanggapi,Tanggep,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0242,Ditanggepin,Ditanggapi,Tanggep,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0243,Tanggepan,Tanggapan,Tanggep,An,Tidak,Nan,Draft_perlu_verifikasi
+A0244,Ngeproses,Memproses,Proses,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0245,Ngeprosesin,Memproses,Proses,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0246,Diprosesin,Diproses,Proses,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0247,Keproses,Terproses,Proses,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0248,Prosesan,Pemrosesan,Proses,An,Tidak,Nan,Draft_perlu_verifikasi
+A0249,Ngelayanin,Melayani,Layan,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0250,Dilayanin,Dilayani,Layan,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0251,Kelayan,Terlayani,Layan,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0252,Layanan,Pelayanan,Layan,An,Tidak,Nan,Draft_perlu_verifikasi
+A0253,Ngetransfer,Mentransfer,Transfer,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0254,Ngetransferin,Mentransfer,Transfer,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0255,Ditransferin,Ditransfer,Transfer,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0256,Ketransfer,Tertransfer,Transfer,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0257,Ngeverifikasi,Memverifikasi,Verifikasi,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0258,Ngeverifikasiin,Memverifikasi,Verifikasi,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0259,Diverifikasiin,Diverifikasi,Verifikasi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0260,Keverifikasi,Terverifikasi,Verifikasi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0261,Ngeinput,Memasukkan data,Input,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0262,Ngeinputin,Memasukkan data,Input,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0263,Diinput,Dimasukkan,Input,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0264,Diinputin,Dimasukkan,Input,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0265,Ngehapus,Menghapus,Hapus,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0266,Ngehapusin,Menghapus,Hapus,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0267,Ngeblokir,Memblokir,Blokir,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0268,Ngeblokirin,Memblokir,Blokir,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0269,Diblokirin,Diblokir,Blokir,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0270,Blokiran,Pemblokiran,Blokir,An,Tidak,Nan,Draft_perlu_verifikasi
+A0271,Ngeblock,Memblokir,Block,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0272,Ngeblockin,Memblokir,Block,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0273,Diblock,Diblokir,Block,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0274,Diblockin,Diblokir,Block,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0275,Keblock,Terblokir,Block,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0276,Nolak,Menolak,Tolak,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0277,Nolakin,Menolak,Tolak,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0278,Ditolakin,Ditolak,Tolak,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0279,Tolakan,Penolakan,Tolak,An,Tidak,Nan,Draft_perlu_verifikasi
+A0280,Nunda,Menunda,Tunda,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0281,Nundain,Menunda,Tunda,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0282,Ditundain,Ditunda,Tunda,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0283,Tundaan,Penundaan,Tunda,An,Tidak,Nan,Draft_perlu_verifikasi
+A0284,Ndaftar,Mendaftar,Daftar,N-,Ya,'ndaftar' = mendaftar (diri sendiri); 'daftarin' = mendaftarkan (orang lain),Draft_perlu_verifikasi
+A0285,Ndaftarin,Mendaftarkan,Daftar,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0286,Didaftarin,Didaftar,Daftar,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0287,Kedaftar,Terdaftar,Daftar,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0288,Daftaran,Pendaftaran,Daftar,An,Tidak,Nan,Draft_perlu_verifikasi
+A0289,Mbayar,Membayar,Bayar,M-,Tidak,Nan,Draft_perlu_verifikasi
+A0290,Mbayarin,Membayarkan,Bayar,M-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0291,Kebayar,Terbayar,Bayar,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0292,Kekirim,Terkirim,Kirim,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0293,Dicekin,Dicek,Cek,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0294,Kecek,Tercek,Cek,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0295,Cekan,Pengecekan,Cek,An,Tidak,Nan,Draft_perlu_verifikasi
+A0296,Ngekonfirmasi,Mengonfirmasi,Konfirmasi,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0297,Ngekonfirmasiin,Mengonfirmasi,Konfirmasi,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0298,Kekonfirmasi,Terkonfirmasi,Konfirmasi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0299,Ngupdate,Memperbarui,Update,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0300,Ngupdatein,Memperbarui,Update,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0301,Diupdatein,Diperbarui,Update,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0302,Keupdate,Terperbarui,Update,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0303,Updatean,Pembaruan,Update,An,Tidak,Nan,Draft_perlu_verifikasi
+A0304,Ngeupdate,Memperbarui,Update,Nge-,Tidak,Varian ngeupdate,Draft_perlu_verifikasi
+A0305,Ngubahin,Mengubah,Ubah,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0306,Diubahin,Diubah,Ubah,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0307,Keubah,Terubah,Ubah,Ke-,Ya,'keubah' = berubah tanpa disengaja/tanpa pemberitahuan,Draft_perlu_verifikasi
+A0308,Ubahan,Perubahan,Ubah,An,Tidak,Nan,Draft_perlu_verifikasi
+A0309,Ngoreksi,Mengoreksi,Koreksi,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0310,Ngoreksiin,Mengoreksi,Koreksi,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0311,Dikoreksiin,Dikoreksi,Koreksi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0312,Kekoreksi,Terkoreksi,Koreksi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0313,Koreksian,Hasil koreksi,Koreksi,An,Tidak,Nan,Draft_perlu_verifikasi
+A0314,Ngisi,Mengisi,Isi,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0315,Ngisiin,Mengisi,Isi,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0316,Diisiin,Diisi,Isi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0317,Keisi,Terisi,Isi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0318,Nyetak,Mencetak,Cetak,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0319,Nyetakin,Mencetak,Cetak,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0320,Dicetakin,Dicetak,Cetak,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0321,Kecetak,Tercetak,Cetak,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0322,Nyimpen,Menyimpan,Simpen,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0323,Nyimpenin,Menyimpan,Simpen,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0324,Disimpen,Disimpan,Simpen,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0325,Disimpenin,Disimpan,Simpen,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0326,Kesimpen,Tersimpan,Simpen,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0327,Simpenan,Simpanan,Simpen,An,Ya,'simpenan' = simpanan/tabungan,Draft_perlu_verifikasi
+A0328,Ngumpul,Berkumpul,Kumpul,Ng-,Ya,'ngumpul' = berkumpul; 'ngumpul tugas' = mengumpulkan,Draft_perlu_verifikasi
+A0329,Dikumpul,Dikumpulkan,Kumpul,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0330,Kekumpul,Terkumpul,Kumpul,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0331,Nyalin,Menyalin,Salin,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0332,Nyalinin,Menyalin,Salin,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0333,Disalinin,Disalin,Salin,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0334,Kesalin,Tersalin,Salin,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0335,Ngefoto,Memotret,Foto,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0336,Ngefotoin,Memotret,Foto,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0337,Difotoin,Difoto,Foto,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0338,Kefoto,Terfoto,Foto,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0339,Fotoan,Hasil foto,Foto,An,Tidak,Nan,Draft_perlu_verifikasi
+A0340,Ngefotokopi,Memfotokopi,Fotokopi,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0341,Ngefotokopiin,Memfotokopi,Fotokopi,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0342,Difotokopiin,Difotokopi,Fotokopi,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0343,Kefotokopi,Terfotokopi,Fotokopi,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0344,Fotokopian,Hasil fotokopi,Fotokopi,An,Tidak,Nan,Draft_perlu_verifikasi
+A0345,Ngaktifin,Mengaktifkan,Aktif,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0346,Diaktifin,Diaktifkan,Aktif,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0347,Keaktif,Teraktifkan,Aktif,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0348,Aktifan,Aktivasi,Aktif,An,Tidak,Nan,Draft_perlu_verifikasi
+A0349,Nonaktifin,Menonaktifkan,Nonaktif,N-in,Tidak,Nan,Draft_perlu_verifikasi
+A0350,Dinonaktifin,Dinonaktifkan,Nonaktif,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0351,Kenonaktif,Ternonaktifkan,Nonaktif,Ke-,Ya,'kenonaktif' = akun/status ternonaktifkan tanpa pemberitahuan,Draft_perlu_verifikasi
+A0352,Nonaktifan,Penonaktifan,Nonaktif,An,Tidak,Nan,Draft_perlu_verifikasi
+A0353,Ngebuka,Membuka,Buka,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0354,Ngebukain,Membukakan,Buka,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0355,Dibukain,Dibuka,Buka,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0356,Kebuka,Terbuka,Buka,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0357,Mbuka,Membuka,Buka,M-,Tidak,Varian mbuka,Draft_perlu_verifikasi
+A0358,Nutup,Menutup,Tutup,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0359,Nutupin,Menutup,Tutup,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0360,Ditutupin,Ditutup,Tutup,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0361,Ketutup,Tertutup,Tutup,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0362,Tutupan,Penutupan,Tutup,An,Tidak,Nan,Draft_perlu_verifikasi
+A0363,Ngeinstall,Memasang,Install,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0364,Ngeinstallin,Memasangkan,Install,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0365,Diinstall,Dipasang,Install,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0366,Diinstallin,Dipasang,Install,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0367,Keinstall,Terpasang,Install,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0368,Ngerestart,Memulai ulang,Restart,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0369,Ngerestartin,Memulai ulang,Restart,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0370,Direstart,Dimulai ulang,Restart,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0371,Direstartin,Dimulai ulang,Restart,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0372,Kerestart,Ter-restart,Restart,Ke-,Ya,'kerestart' = restart sendiri tanpa disengaja,Draft_perlu_verifikasi
+A0373,Ngerefresh,Memuat ulang,Refresh,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0374,Ngerefreshin,Memuat ulang,Refresh,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0375,Direfresh,Dimuat ulang,Refresh,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0376,Direfreshin,Dimuat ulang,Refresh,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0377,Kerefresh,Termuat ulang,Refresh,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0378,Ngereload,Memuat ulang,Reload,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0379,Ngereloadin,Memuat ulang,Reload,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0380,Direload,Dimuat ulang,Reload,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0381,Direloadin,Dimuat ulang,Reload,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0382,Kereload,Termuat ulang,Reload,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0383,Ngeedit,Menyunting,Edit,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0384,Ngeeditin,Menyunting,Edit,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0385,Diedit,Disunting,Edit,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0386,Dieditin,Disunting,Edit,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0387,Keedit,Tersunting,Edit,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0388,Editan,Hasil suntingan,Edit,An,Tidak,Nan,Draft_perlu_verifikasi
+A0389,Nyalahin,Menyalahkan,Salah,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0390,Disalahin,Disalahkan,Salah,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0391,Nyelip,Menyelip,Selip,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0392,Nyelipin,Menyelipkan,Selip,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0393,Diselip,Diselipkan,Selip,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0394,Diselipin,Diselipkan,Selip,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0395,Keselip,Terselip,Selip,Ke-,Ya,'keselip' = terselip (berkas/pesan terlewat) atau terselip di antara tumpukan,Draft_perlu_verifikasi
+A0396,Ngedobel,Menggandakan,Dobel,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0397,Ngedobelin,Menggandakan,Dobel,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0398,Didobel,Digandakan,Dobel,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0399,Didobelin,Digandakan,Dobel,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0400,Kedobel,Tercatat ganda,Dobel,Ke-,Ya,'kedobel' = tercatat/terbayar/ter-input ganda,Draft_perlu_verifikasi
+A0401,Nabrak,Menabrak,Tabrak,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0402,Nabrakin,Menabrakkan,Tabrak,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0403,Ditabrakin,Ditabrak,Tabrak,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0404,Ketabrak,Bertabrakan (jadwal bentrok),Tabrak,Ke-,Ya,'ketabrak' = jadwal bentrok atau tertabrak (kecelakaan); di domain KRS biasanya bentrok,Draft_perlu_verifikasi
+A0405,Ngegeser,Menggeser,Geser,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0406,Ngegeserin,Menggeser,Geser,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0407,Digeserin,Digeser,Geser,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0408,Kegeser,Tergeser,Geser,Ke-,Ya,'kegeser' = jadwal/kelas tergeser tanpa pemberitahuan,Draft_perlu_verifikasi
+A0409,Ngitung,Menghitung,Hitung,Ng-,Tidak,Nan,Draft_perlu_verifikasi
+A0410,Ngitungin,Menghitung,Hitung,Ng-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0411,Dihitungin,Dihitung,Hitung,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0412,Kehitung,Terhitung,Hitung,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0413,Ngejadwalin,Menjadwalkan,Jadwal,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0414,Dijadwalin,Dijadwalkan,Jadwal,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0415,Kejadwal,Terjadwal,Jadwal,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0416,Jadwalan,Penjadwalan,Jadwal,An,Tidak,Nan,Draft_perlu_verifikasi
+A0417,Ngegagalin,Menggagalkan,Gagal,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0418,Digagalin,Digagalkan,Gagal,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0419,Ngelulusin,Meluluskan,Lulus,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0420,Dilulusin,Diluluskan,Lulus,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0421,Nyariin,Mencarikan,Cari,Ny-...-in,Ya,'nyariin' = mencarikan atau mencari (mencari saya),Draft_perlu_verifikasi
+A0422,Dicariin,Dicari,Cari,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0423,Nyatet,Mencatat,Catet,Ny-,Tidak,Nan,Draft_perlu_verifikasi
+A0424,Nyatetin,Mencatat,Catet,Ny-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0425,Dicatet,Dicatat,Catet,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0426,Dicatetin,Dicatat,Catet,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0427,Kecatet,Tercatat,Catet,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0428,Catetan,Catatan,Catet,An,Tidak,Nan,Draft_perlu_verifikasi
+A0429,Nuker,Menukar,Tuker,N-,Tidak,Nan,Draft_perlu_verifikasi
+A0430,Nukerin,Menukar,Tuker,N-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0431,Dituker,Ditukar,Tuker,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0432,Ditukerin,Ditukar,Tuker,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0433,Ketuker,Tertukar,Tuker,Ke-,Ya,'ketuker' = tertukar (data/berkas/nilai tertukar),Draft_perlu_verifikasi
+A0434,Ngegabung,Bergabung,Gabung,Nge-,Ya,'ngegabung' = bergabung atau menggabungkan,Draft_perlu_verifikasi
+A0435,Ngegabungin,Menggabungkan,Gabung,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0436,Digabung,Digabungkan,Gabung,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0437,Digabungin,Digabungkan,Gabung,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0438,Kegabung,Tergabung,Gabung,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0439,Ngepisah,Memisahkan,Pisah,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0440,Ngepisahin,Memisahkan,Pisah,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0441,Dipisah,Dipisahkan,Pisah,Di-,Tidak,Nan,Draft_perlu_verifikasi
+A0442,Dipisahin,Dipisahkan,Pisah,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0443,Kepisah,Terpisah,Pisah,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0444,Ngekunci,Mengunci,Kunci,Nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0445,Ngekunciin,Mengunci,Kunci,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0446,Dikunciin,Dikunci,Kunci,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0447,Kekunci,Terkunci,Kunci,Ke-,Ya,'kekunci' = terkunci (akun/pintu),Draft_perlu_verifikasi
+A0448,Ngemacetin,Memacetkan,Macet,Nge-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0449,Dimacetin,Dimacetkan,Macet,Di-...-in,Tidak,Nan,Draft_perlu_verifikasi
+A0450,Kemacet,Macet,Macet,Ke-,Tidak,Pasif tak sengaja (ke-): kejadian di luar kendali pelaku,Draft_perlu_verifikasi
+A0451,Pendingnya,Tertundanya,Pending,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0452,Lemotnya,Lambatnya,Lemot,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0453,Errornya,Kesalahannya,Error,Nya,Tidak,Campur kode,Draft_perlu_verifikasi
+A0454,Ribetnya,Rumitnya,Ribet,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0455,Dispennya,Dispensasinya,Dispen,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0456,Approvenya,Persetujuannya,Approve,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0457,Rejectnya,Penolakannya,Reject,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0458,Printnya,Hasil cetaknya,Print,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0459,Submitnya,Pengumpulannya,Submit,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0460,Loginnya,Proses masuknya,Login,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0461,Resetnya,Pengaturan ulangnya,Reset,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0462,Downloadnya,Unduhannya,Download,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0463,Uploadnya,Unggahannya,Upload,Nya,Tidak,Nan,Draft_perlu_verifikasi
+A0464,Lockannya,Penguncian,Lock,An-nya,Tidak,Nan,Draft_perlu_verifikasi
+A0465,Nunggu-nunggu,Menunggu-nunggu,Tunggu,Reduplikasi n-,Tidak,Nan,Draft_perlu_verifikasi
+A0466,Ngecek-ngecek,Mengecek berulang,Cek,Reduplikasi nge-,Tidak,Nan,Draft_perlu_verifikasi
+A0467,Kelempar-lempar,Terlempar-lempar,Lempar,Ke-...reduplikasi,Tidak,Dilempar antarunit tanpa penyelesaian,Draft_perlu_verifikasi
+A0468,Keoper,Terlempar ke unit lain,Oper,Ke-,Ya,'keoper' = terlempar/diarahkan ke unit lain,Draft_perlu_verifikasi
+A0469,Dilockkan,Dikunci,Lock,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0470,Didropkan,Digugurkan,Drop,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0471,Disubmitkan,Dikumpulkan,Submit,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0472,Dipendingkan,Ditunda,Pending,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0473,Diapprovekan,Disetujui,Approve,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0474,Direjectkan,Ditolak,Reject,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0475,Direvisikan,Direvisi,Revisi,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0476,Diprintkan,Dicetak,Print,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0477,Didownloadkan,Diunduh,Download,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0478,Diuploadkan,Diunggah,Upload,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0479,Discankan,Dipindai,Scan,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0480,Diresetkan,Diatur ulang,Reset,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0481,Dikomplainkan,Dikeluhkan,Komplain,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0482,Ditransferkan,Ditransfer,Transfer,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0483,Diverifikasikan,Diverifikasi,Verifikasi,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0484,Diinputkan,Dimasukkan,Input,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0485,Diblockkan,Diblokir,Block,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0486,Diinstallkan,Dipasang,Install,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0487,Direstartkan,Dimulai ulang,Restart,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0488,Direfreshkan,Dimuat ulang,Refresh,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0489,Dieditkan,Disunting,Edit,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0490,Diupdatekan,Diperbarui,Update,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0491,Dikonfirmasikan,Dikonfirmasi,Konfirmasi,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0492,Dicekkan,Diperiksa,Cek,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0493,Difotokan,Difoto,Foto,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0494,Difotokopikan,Difotokopi,Fotokopi,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0495,Didobelkan,Digandakan,Dobel,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0496,Dicancelkan,Dibatalkan,Cancel,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0497,Diclosekan,Ditutup,Close,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi
+A0498,Diacckan,Disetujui,Acc,Di-...-kan,Tidak,Bentuk semi-baku: di- + kata serapan/dasar + -kan; padanan baku mengikuti kata kerja Indonesia,Draft_perlu_verifikasi

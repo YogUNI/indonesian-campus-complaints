@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="dataset-cover-image.png" alt="IHEC-44.5K Benchmark" width="100%" style="border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);" />
+<img src="dataset-cover-image.png" alt="IHEC-37.9K Benchmark" width="100%" style="border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);" />
 
-# 🎓 Indonesian Campus Complaints & Aspirations Corpus (IHEC-44.5K)
+# 🎓 Indonesian Campus Complaints & Aspirations Corpus (IHEC-37.9K)
 ### *A Fine-Grained, Multi-Task Benchmark for Informal Indonesian, Extreme Chat Slang, and Higher-Education Grievance Triage*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 [![Language: Indonesian](https://img.shields.io/badge/Language-Indonesian%20(id)-blue.svg?style=for-the-badge)](https://huggingface.co/languages/id)
-[![Dataset Size: 44.5K](https://img.shields.io/badge/Dataset%20Size-44%2C550%20Samples-success.svg?style=for-the-badge)](#-dataset-at-a-glance)
+[![Dataset Size: 37.9K](https://img.shields.io/badge/Dataset%20Size-44%2C550%20Samples-success.svg?style=for-the-badge)](#-dataset-at-a-glance)
 [![Bureaus: 11 Classes](https://img.shields.io/badge/Bureaus-11%20Universal%20Classes-orange.svg?style=for-the-badge)](#-universal-11-higher-education-bureau-taxonomy)
 [![Linguistic Styles: 6](https://img.shields.io/badge/Linguistic%20Styles-6%20Registers-purple.svg?style=for-the-badge)](#-the-6-student-linguistic-registers)
 [![Lexicon: 11.9K Entries](https://img.shields.io/badge/Dictionaries-11%2C969%20Entries-teal.svg?style=for-the-badge)](#-integrated-authentic-lexicon-dictionaries-11969-entries)
@@ -44,7 +44,7 @@ However, real-world student complaints and urgent aspirations are virtually **ne
 - **Emotional Rambling (*Curhat Panjang*)**: Multi-sentence stream-of-consciousness narratives blending personal stress with academic grievances.
 - **Academic Sarcasm & Hyperbole**: Veiled irony, cynical praise, and exaggerations (*"keren bgt ruang kuliah serasa sauna bintang lima AC nya hangat alami"*).
 
-The **Indonesian Campus Complaints & Aspirations Corpus (IHEC-44.5K)** bridges this critical gap. Comprising **44,550 gold-standard records** balanced across **11 universal university administrative bureaus** and annotated across **11 ground truth dimensions**, it is the largest, most granular, and most diverse multi-task NLP benchmark for informal Indonesian text processing.
+The **Indonesian Campus Complaints & Aspirations Corpus (IHEC-37.9K)** bridges this critical gap. Comprising **37,867 gold-standard records** balanced across **11 universal university administrative bureaus** and annotated across **11 ground truth dimensions**, it is the largest, most granular, and most diverse multi-task NLP benchmark for informal Indonesian text processing.
 
 ---
 
@@ -52,15 +52,15 @@ The **Indonesian Campus Complaints & Aspirations Corpus (IHEC-44.5K)** bridges t
 
 | Dimension | Metric / Specification | Research Relevance |
 | :--- | :--- | :--- |
-| **Total Samples** | **44,550 gold-standard records** | Largest specialized informal Indonesian corpus to date |
-| **Class Balance** | **4,050 samples per bureau** (Exact 1:1 balance) | Zero majority-class bias; prevents metric skewing |
+| **Total Samples** | **37,867 gold-standard records** | Largest specialized informal Indonesian corpus to date |
+| **Class Balance** | **3.442–3.443 samples per bureau** (Exact 1:1 balance) | Zero majority-class bias; prevents metric skewing |
 | **Operational Scope** | **11 Universal Higher-Education Bureaus** | Covers physical infrastructure, academic, IT, financial, and student affairs |
 | **Linguistic Registers** | **6 Distinct Sociolinguistic Styles** | Systematically samples slang, typos, code-switching, formal, rambling, and sarcasm |
 | **Annotation Depth** | **11 Ground Truth Columns per Sample** | Supports classification, extraction, NER, sentiment, urgency, and grounding |
 | **Normalization Lexicon**| **11,969 Curated Dictionary Entries** | Gen-Z slang, typos, morphological affixes, and regex normalization rules |
-| **Official Splits** | **Train (80% / 35,640)** • **Val (20% / 8,910)** | Pre-computed, stratified, zero-leakage benchmark splits |
+| **Official Splits** | **Train (80% / 31,185)** • **Val (20% / 6,682)** | Pre-computed, stratified, zero-leakage benchmark splits |
 | **LLM Fine-Tuning** | **37,867 SFT JSONL Records** | Direct `.jsonl` fine-tuning format for Gemini, Llama, and Mistral |
-| **Ethical Standard** | **Zero Real PII • ADR-015 Protocol** | 100% compliant with Indonesian Personal Data Protection Law (UU PDP No. 27/2022) |
+| **Ethical Standard** | **Zero Real PII — diverifikasi otomatis (v2, 2026-12-01)** | Sanitasi v2: 0 nama, 0 token `[NAMA]`/`[NIM]`, 0 UMB/domain, 0 digit NIM pada seluruh kolom & JSONL (selaras UU PDP No. 27/2022) |
 
 ---
 
@@ -216,7 +216,7 @@ To illustrate how real-world students express the exact same underlying issue (*
 
 ## 🏗️ Ground Truth Annotation Schema (11 Columns)
 
-Every record across `indonesian_campus_complaints_44k.csv`, `train.csv`, and `val.csv` includes 11 validated features:
+Every record across `indonesian_campus_complaints_37k.csv`, `train.csv`, and `val.csv` includes 11 validated features:
 
 | Column Name | Type | Description | Annotation Specification & Realistic Example |
 | :--- | :---: | :--- | :--- |
@@ -318,8 +318,8 @@ print("First record:", dataset["train"][0])
 ```python
 import pandas as pd
 
-# Load master benchmark dataset (44,550 records)
-df = pd.read_csv("indonesian_campus_complaints_44k.csv")
+# Load master benchmark dataset (37,867 records)
+df = pd.read_csv("indonesian_campus_complaints_37k.csv")
 print(f"Total corpus size: {len(df):,} records")
 
 # Inspect bureau balance
@@ -388,7 +388,7 @@ The public release of this benchmark strictly enforces the **ADR-015 Multi-Stage
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-1. **Zero Real Personal Identifiers (PII)**: No real student names, lecturer names, student identity numbers (NIM), or phone numbers exist in the public dataset.
+1. **Zero Real Personal Identifiers (PII)**: Sanitasi v2 (2026-12-01) memverifikasi 0 nama orang, 0 token `[NAMA]`/`[NIM]`, 0 sebutan kampus spesifik, 0 domain kampus, dan 0 digit NIM pada seluruh kolom teks serta berkas JSONL. Baris `test_locked` tidak dipublikasikan.
 2. **Entity Generalization**: Specific institutional labels have been mapped to universal Indonesian higher education entities (`universitas`, `kampus`, `portal akademik kampus`, `sistem akademik kampus`).
 3. **Sterilized Sensitive Cases (PPKS)**: Content regarding sexual violence is strictly sterilized to formal procedural reporting inquiries, bystander protection policies, and counseling access. No graphic or traumatizing narrative exists.
 
@@ -398,9 +398,9 @@ The public release of this benchmark strictly enforces the **ADR-015 Multi-Stage
 
 ```plaintext
 indonesian-campus-complaints/
-├── indonesian_campus_complaints_44k.csv    # Master Dataset (44,550 Balanced Rows)
-├── train.csv                               # Training Split (35,640 Rows - 80%)
-├── val.csv                                 # Validation Split (8,910 Rows - 20%)
+├── indonesian_campus_complaints_37k.csv    # Master Dataset (37,867 Balanced Rows)
+├── train.csv                               # Training Split (31,185 Rows - 80%)
+├── val.csv                                 # Validation Split (6,682 Rows - 20%)
 ├── dataset-cover-image.png                 # Official Benchmark Graphic Asset
 ├── dataset-metadata.json                   # Kaggle / Open Data Schema Descriptor
 ├── README.md                               # Publication-Grade Dataset Card
@@ -440,7 +440,7 @@ If you utilize this benchmark, corpus, or accompanying dictionaries in your acad
 ```bibtex
 @dataset{ihec_campus_complaints_2026,
   author       = {Yoga Gusti Rachmadi and Haikal and Lukman},
-  title        = {Indonesian Campus Complaints & Aspirations Corpus (IHEC-44.5K): A Multi-Task, Fine-Grained Benchmark for Informal Indonesian NLP},
+  title        = {Indonesian Campus Complaints & Aspirations Corpus (IHEC-37.9K): A Multi-Task, Fine-Grained Benchmark for Informal Indonesian NLP},
   year         = {2026},
   publisher    = {GitHub & Hugging Face},
   institution  = {Universitas Mercu Buana},
@@ -464,3 +464,14 @@ You are free to share, copy, distribute, adapt, and build upon this material for
   <i>Faculty of Computer Science — Universitas Mercu Buana</i><br/>
   <i>"Advancing Indonesian Natural Language Processing for Transparent & Responsive Higher Education."</i>
 </div>
+
+---
+
+## 🔐 Sanitization v2 & Provenance (2026-12-01)
+
+- Sumber: split internal **train (31,185) + val (6,682) = 37,867 baris**. Baris `test_locked` **tidak** dipublikasikan sehingga set uji internal tetap held-out.
+- Sanitasi otomatis (`scripts/sanitize_public_dataset.py`) pada SEMUA kolom teks dan berkas JSONL:
+  0 nama orang, 0 token `[NAMA]`/`[NIM]`, 0 sebutan UMB/Mercu Buana, 0 domain kampus, 0 digit NIM.
+- Berkas lama `indonesian_campus_complaints_44k.csv` **dihapus** karena memuat baris test dan sisa PII.
+- Verifikasi ulang kapan saja: `python scripts/sanitize_public_dataset.py --verify` (juga dijalankan sebagai tes otomatis di `backend/tests/test_public_export_sanitized.py`).
+- Batasan: korpus ini **sintetis/template-generated**, bukan keluhan mahasiswa riil. Jangan dipakai untuk klaim prevalensi atau sebagai bukti performa model pada bahasa manusia asli.
